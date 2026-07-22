@@ -1,0 +1,1079 @@
+2025-07-31T11:32:40.289 INFO  console - Installing service 'Jenkins Agent (jenkins-agent)'...
+2025-07-31T11:32:40.349 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was installed successfully.
+2025-07-31T11:32:57.199 DEBUG console - Starting WinSW in service mode.
+2025-07-31T11:32:57.233 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-07-31T11:32:57.250 INFO  service - Starting java
+2025-07-31T11:32:57.285 INFO  service - Started process java (16952).
+2025-07-31T11:32:57.311 INFO  service - Service started successfully.
+2025-08-05T22:24:08.815 WARN  service - Child process 'java (16952)' finished with code 143.
+2025-08-06T08:53:43.537 DEBUG console - Starting WinSW in service mode.
+2025-08-06T08:53:43.666 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-08-06T08:53:43.901 INFO  service - Starting java
+2025-08-06T08:53:44.059 INFO  service - Started process java (10056).
+2025-08-06T08:53:44.133 INFO  service - Service started successfully.
+2025-08-06T08:53:49.587 WARN  service - Child process 'java (10056)' finished with code -1.
+2025-08-06T22:15:57.894 DEBUG console - Starting WinSW in service mode.
+2025-08-06T22:15:58.034 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-08-06T22:15:58.141 INFO  service - Starting java
+2025-08-06T22:15:58.323 INFO  service - Started process java (9556).
+2025-08-06T22:15:58.399 INFO  service - Service started successfully.
+2025-08-06T22:16:02.416 WARN  service - Child process 'java (9556)' finished with code -1.
+2025-08-07T09:29:37.774 DEBUG console - Starting WinSW in service mode.
+2025-08-07T09:29:37.807 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-08-07T09:29:37.823 INFO  service - Starting java
+2025-08-07T09:29:37.874 INFO  service - Started process java (10272).
+2025-08-07T09:29:37.897 INFO  service - Service started successfully.
+2025-08-08T09:49:17.808 INFO  service - Stopping jenkins-agent
+2025-08-08T09:49:17.821 DEBUG service - ProcessKill 10272
+2025-08-08T09:49:17.885 INFO  service - Child process 'java (10272)' canceled with code -1073741510.
+2025-08-08T09:49:17.906 DEBUG service - Found child process 'java (25036)'.
+2025-08-08T09:49:17.909 DEBUG service - Stopping process 'java (25036)'...
+2025-08-08T09:49:18.072 ERROR service - Failed to shut down service.
+System.InvalidOperationException: Process was not started by this object, so requested information cannot be determined.
+   at System.Diagnostics.Process.EnsureState(State)
+   at System.Diagnostics.Process.get_ExitCode()
+   at WinSW.Util.ProcessExtensions.StopPrivate(Process, Int32)
+   at WinSW.Util.ProcessExtensions.StopTree(Process, Int32)
+   at WinSW.Util.ProcessExtensions.StopDescendants(Process, Int32)
+   at WinSW.WrapperService.DoStop()
+   at WinSW.WrapperService.OnShutdown()
+2025-08-08T09:49:52.505 DEBUG console - Starting WinSW in service mode.
+2025-08-08T09:49:52.650 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-08-08T09:49:52.753 INFO  service - Starting java
+2025-08-08T09:49:52.885 INFO  service - Started process java (9432).
+2025-08-08T09:49:53.008 INFO  service - Service started successfully.
+2025-08-08T09:49:59.061 WARN  service - Child process 'java (9432)' finished with code -1.
+2025-08-09T10:13:05.445 DEBUG console - Starting WinSW in service mode.
+2025-08-09T10:13:05.522 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-08-09T10:13:05.611 INFO  service - Starting java
+2025-08-09T10:13:05.695 INFO  service - Started process java (7732).
+2025-08-09T10:13:05.746 INFO  service - Service started successfully.
+2025-08-09T10:13:13.214 WARN  service - Child process 'java (7732)' finished with code -1.
+2025-08-13T09:08:09.922 DEBUG console - Starting WinSW in service mode.
+2025-08-13T09:08:09.954 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-08-13T09:08:09.970 INFO  service - Starting java
+2025-08-13T09:08:10.006 INFO  service - Started process java (44000).
+2025-08-13T09:08:10.031 INFO  service - Service started successfully.
+2025-08-14T15:12:23.973 WARN  service - Child process 'java (44000)' finished with code 143.
+2025-08-14T15:13:04.201 DEBUG console - Starting WinSW in service mode.
+2025-08-14T15:13:04.339 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-08-14T15:13:04.466 INFO  service - Starting java
+2025-08-14T15:13:04.718 INFO  service - Started process java (9856).
+2025-08-14T15:13:04.834 INFO  service - Service started successfully.
+2025-08-14T15:13:10.106 WARN  service - Child process 'java (9856)' finished with code -1.
+2025-08-14T15:14:49.458 DEBUG console - Starting WinSW in service mode.
+2025-08-14T15:14:49.626 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-08-14T15:14:49.775 INFO  service - Starting java
+2025-08-14T15:14:50.036 INFO  service - Started process java (9732).
+2025-08-14T15:14:50.182 INFO  service - Service started successfully.
+2025-08-14T15:14:54.558 WARN  service - Child process 'java (9732)' finished with code -1.
+2025-08-18T09:14:59.061 DEBUG console - Starting WinSW in service mode.
+2025-08-18T09:14:59.293 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-08-18T09:14:59.410 INFO  service - Starting java
+2025-08-18T09:14:59.574 INFO  service - Started process java (10092).
+2025-08-18T09:14:59.632 INFO  service - Service started successfully.
+2025-08-18T09:15:04.861 WARN  service - Child process 'java (10092)' finished with code -1.
+2025-08-19T10:44:53.342 DEBUG console - Starting WinSW in service mode.
+2025-08-19T10:44:53.437 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-08-19T10:44:53.488 INFO  service - Starting java
+2025-08-19T10:44:53.557 INFO  service - Started process java (10016).
+2025-08-19T10:44:53.648 INFO  service - Service started successfully.
+2025-08-19T10:44:57.637 WARN  service - Child process 'java (10016)' finished with code -1.
+2025-08-21T14:56:55.990 DEBUG console - Starting WinSW in service mode.
+2025-08-21T14:56:56.024 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-08-21T14:56:56.040 INFO  service - Starting java
+2025-08-21T14:56:56.076 INFO  service - Started process java (32500).
+2025-08-21T14:56:56.101 INFO  service - Service started successfully.
+2025-08-22T15:15:11.647 WARN  service - Child process 'java (32500)' finished with code 143.
+2025-08-22T15:16:00.548 DEBUG console - Starting WinSW in service mode.
+2025-08-22T15:16:00.617 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-08-22T15:16:00.691 INFO  service - Starting java
+2025-08-22T15:16:00.967 INFO  service - Started process java (9552).
+2025-08-22T15:16:01.072 INFO  service - Service started successfully.
+2025-08-22T15:16:07.970 WARN  service - Child process 'java (9552)' finished with code -1.
+2025-08-22T15:49:10.395 DEBUG console - Starting WinSW in service mode.
+2025-08-22T15:49:10.557 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-08-22T15:49:10.690 INFO  service - Starting java
+2025-08-22T15:49:10.817 INFO  service - Started process java (10404).
+2025-08-22T15:49:10.913 INFO  service - Service started successfully.
+2025-08-22T15:49:15.718 WARN  service - Child process 'java (10404)' finished with code -1.
+2025-08-25T11:45:53.721 DEBUG console - Starting WinSW in service mode.
+2025-08-25T11:45:53.824 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-08-25T11:45:53.901 INFO  service - Starting java
+2025-08-25T11:45:54.043 INFO  service - Started process java (10024).
+2025-08-25T11:45:54.125 INFO  service - Service started successfully.
+2025-08-25T11:45:59.432 WARN  service - Child process 'java (10024)' finished with code -1.
+2025-08-26T11:08:31.790 DEBUG console - Starting WinSW in service mode.
+2025-08-26T11:08:31.885 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-08-26T11:08:31.958 INFO  service - Starting java
+2025-08-26T11:08:32.088 INFO  service - Started process java (9892).
+2025-08-26T11:08:32.162 INFO  service - Service started successfully.
+2025-08-26T11:08:37.032 WARN  service - Child process 'java (9892)' finished with code -1.
+2025-08-27T18:32:54.562 DEBUG console - Starting WinSW in service mode.
+2025-08-27T18:32:54.680 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-08-27T18:32:54.770 INFO  service - Starting java
+2025-08-27T18:32:54.850 INFO  service - Started process java (10204).
+2025-08-27T18:32:54.940 INFO  service - Service started successfully.
+2025-08-27T18:32:59.371 WARN  service - Child process 'java (10204)' finished with code -1.
+2025-08-29T11:09:35.436 DEBUG console - Starting WinSW in service mode.
+2025-08-29T11:09:35.537 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-08-29T11:09:35.603 INFO  service - Starting java
+2025-08-29T11:09:35.777 INFO  service - Started process java (9848).
+2025-08-29T11:09:35.870 INFO  service - Service started successfully.
+2025-08-29T11:09:41.014 WARN  service - Child process 'java (9848)' finished with code -1.
+2025-09-01T07:16:52.834 DEBUG console - Starting WinSW in service mode.
+2025-09-01T07:16:52.927 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-09-01T07:16:53.009 INFO  service - Starting java
+2025-09-01T07:16:53.144 INFO  service - Started process java (10144).
+2025-09-01T07:16:53.240 INFO  service - Service started successfully.
+2025-09-01T07:16:58.278 WARN  service - Child process 'java (10144)' finished with code -1.
+2025-09-03T12:57:37.924 DEBUG console - Starting WinSW in service mode.
+2025-09-03T12:57:38.062 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-09-03T12:57:38.186 INFO  service - Starting java
+2025-09-03T12:57:38.510 INFO  service - Started process java (9488).
+2025-09-03T12:57:38.641 INFO  service - Service started successfully.
+2025-09-03T12:57:43.769 WARN  service - Child process 'java (9488)' finished with code -1.
+2025-09-03T13:03:11.360 DEBUG console - Starting WinSW in service mode.
+2025-09-03T13:03:11.478 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-09-03T13:03:11.551 INFO  service - Starting java
+2025-09-03T13:03:11.816 INFO  service - Started process java (9600).
+2025-09-03T13:03:11.984 INFO  service - Service started successfully.
+2025-09-03T13:03:17.662 WARN  service - Child process 'java (9600)' finished with code -1.
+2025-09-09T10:06:07.315 DEBUG console - Starting WinSW in service mode.
+2025-09-09T10:06:07.445 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-09-09T10:06:07.518 INFO  service - Starting java
+2025-09-09T10:06:07.655 INFO  service - Started process java (8468).
+2025-09-09T10:06:07.736 INFO  service - Service started successfully.
+2025-09-09T10:06:16.653 WARN  service - Child process 'java (8468)' finished with code -1.
+2025-09-10T11:50:44.718 DEBUG console - Starting WinSW in service mode.
+2025-09-10T11:50:44.804 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-09-10T11:50:44.934 INFO  service - Starting java
+2025-09-10T11:50:45.071 INFO  service - Started process java (9976).
+2025-09-10T11:50:45.129 INFO  service - Service started successfully.
+2025-09-10T11:50:50.201 WARN  service - Child process 'java (9976)' finished with code -1.
+2025-09-10T19:40:49.012 DEBUG console - Starting WinSW in service mode.
+2025-09-10T19:40:49.123 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-09-10T19:40:49.248 INFO  service - Starting java
+2025-09-10T19:40:49.418 INFO  service - Started process java (9508).
+2025-09-10T19:40:49.511 INFO  service - Service started successfully.
+2025-09-10T19:41:01.908 WARN  service - Child process 'java (9508)' finished with code -1.
+2025-09-11T20:19:01.826 DEBUG console - Starting WinSW in service mode.
+2025-09-11T20:19:01.918 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-09-11T20:19:02.046 INFO  service - Starting java
+2025-09-11T20:19:02.346 INFO  service - Started process java (9848).
+2025-09-11T20:19:02.465 INFO  service - Service started successfully.
+2025-09-11T20:19:10.226 WARN  service - Child process 'java (9848)' finished with code -1.
+2025-09-12T10:11:54.915 DEBUG console - Starting WinSW in service mode.
+2025-09-12T10:11:55.056 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-09-12T10:11:55.141 INFO  service - Starting java
+2025-09-12T10:11:55.296 INFO  service - Started process java (9756).
+2025-09-12T10:11:55.398 INFO  service - Service started successfully.
+2025-09-12T10:12:01.458 WARN  service - Child process 'java (9756)' finished with code -1.
+2025-09-15T10:43:52.877 DEBUG console - Starting WinSW in service mode.
+2025-09-15T10:43:52.954 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-09-15T10:43:53.045 INFO  service - Starting java
+2025-09-15T10:43:53.139 INFO  service - Started process java (10096).
+2025-09-15T10:43:53.202 INFO  service - Service started successfully.
+2025-09-15T10:43:59.346 WARN  service - Child process 'java (10096)' finished with code -1.
+2025-09-19T10:06:34.994 DEBUG console - Starting WinSW in service mode.
+2025-09-19T10:06:35.132 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-09-19T10:06:35.202 INFO  service - Starting java
+2025-09-19T10:06:35.363 INFO  service - Started process java (9992).
+2025-09-19T10:06:35.498 INFO  service - Service started successfully.
+2025-09-19T10:06:43.193 WARN  service - Child process 'java (9992)' finished with code -1.
+2025-09-26T11:26:17.271 DEBUG console - Starting WinSW in service mode.
+2025-09-26T11:26:17.406 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-09-26T11:26:17.535 INFO  service - Starting java
+2025-09-26T11:26:17.634 INFO  service - Started process java (10000).
+2025-09-26T11:26:17.711 INFO  service - Service started successfully.
+2025-09-26T11:26:23.028 WARN  service - Child process 'java (10000)' finished with code -1.
+2025-09-29T10:43:21.192 DEBUG console - Starting WinSW in service mode.
+2025-09-29T10:43:21.333 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-09-29T10:43:21.399 INFO  service - Starting java
+2025-09-29T10:43:21.546 INFO  service - Started process java (9728).
+2025-09-29T10:43:21.601 INFO  service - Service started successfully.
+2025-09-29T10:43:26.898 WARN  service - Child process 'java (9728)' finished with code -1.
+2025-10-02T07:46:49.576 DEBUG console - Starting WinSW in service mode.
+2025-10-02T07:46:49.655 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-10-02T07:46:49.715 INFO  service - Starting java
+2025-10-02T07:46:49.873 INFO  service - Started process java (9360).
+2025-10-02T07:46:49.967 INFO  service - Service started successfully.
+2025-10-02T07:46:56.084 WARN  service - Child process 'java (9360)' finished with code -1.
+2025-10-02T07:48:52.158 DEBUG console - Starting WinSW in service mode.
+2025-10-02T07:48:52.249 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-10-02T07:48:52.365 INFO  service - Starting java
+2025-10-02T07:48:52.530 INFO  service - Started process java (9444).
+2025-10-02T07:48:52.643 INFO  service - Service started successfully.
+2025-10-02T07:48:57.903 WARN  service - Child process 'java (9444)' finished with code -1.
+2025-10-03T11:53:44.170 DEBUG console - Starting WinSW in service mode.
+2025-10-03T11:53:44.251 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-10-03T11:53:44.352 INFO  service - Starting java
+2025-10-03T11:53:44.573 INFO  service - Started process java (9768).
+2025-10-03T11:53:44.648 INFO  service - Service started successfully.
+2025-10-03T11:53:51.388 WARN  service - Child process 'java (9768)' finished with code -1.
+2025-10-07T09:39:35.092 DEBUG console - Starting WinSW in service mode.
+2025-10-07T09:39:35.200 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-10-07T09:39:35.376 INFO  service - Starting java
+2025-10-07T09:39:35.557 INFO  service - Started process java (9672).
+2025-10-07T09:39:35.641 INFO  service - Service started successfully.
+2025-10-07T09:39:40.497 WARN  service - Child process 'java (9672)' finished with code -1.
+2025-10-07T11:43:10.952 DEBUG console - Starting WinSW in service mode.
+2025-10-07T11:43:11.136 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-10-07T11:43:11.272 INFO  service - Starting java
+2025-10-07T11:43:11.405 INFO  service - Started process java (9712).
+2025-10-07T11:43:11.485 INFO  service - Service started successfully.
+2025-10-07T11:43:16.655 WARN  service - Child process 'java (9712)' finished with code -1.
+2025-10-07T12:22:10.368 DEBUG console - Starting WinSW in service mode.
+2025-10-07T12:22:10.437 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-10-07T12:22:10.495 INFO  service - Starting java
+2025-10-07T12:22:10.579 INFO  service - Started process java (10228).
+2025-10-07T12:22:10.643 INFO  service - Service started successfully.
+2025-10-07T12:22:15.327 WARN  service - Child process 'java (10228)' finished with code -1.
+2025-10-07T12:30:14.291 DEBUG console - Starting WinSW in service mode.
+2025-10-07T12:30:14.395 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-10-07T12:30:14.474 INFO  service - Starting java
+2025-10-07T12:30:14.650 INFO  service - Started process java (10072).
+2025-10-07T12:30:14.711 INFO  service - Service started successfully.
+2025-10-07T12:30:19.520 WARN  service - Child process 'java (10072)' finished with code -1.
+2025-10-07T12:32:14.670 DEBUG console - Starting WinSW in service mode.
+2025-10-07T12:32:14.837 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-10-07T12:32:14.973 INFO  service - Starting java
+2025-10-07T12:32:15.254 INFO  service - Started process java (10400).
+2025-10-07T12:32:15.311 INFO  service - Service started successfully.
+2025-10-07T12:32:20.298 WARN  service - Child process 'java (10400)' finished with code -1.
+2025-10-07T12:32:20.317 DEBUG service - Found child process 'java (10444)'.
+2025-10-07T12:32:20.320 DEBUG service - Stopping process 'java (10444)'...
+2025-10-07T12:32:20.320 DEBUG service - Process 'java (10444)' has already exited.
+2025-10-07T16:30:04.599 DEBUG console - Starting WinSW in service mode.
+2025-10-07T16:30:04.750 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-10-07T16:30:04.870 INFO  service - Starting java
+2025-10-07T16:30:05.080 INFO  service - Started process java (10272).
+2025-10-07T16:30:05.194 INFO  service - Service started successfully.
+2025-10-07T16:30:10.795 WARN  service - Child process 'java (10272)' finished with code -1.
+2025-10-07T16:46:26.552 DEBUG console - Starting WinSW in service mode.
+2025-10-07T16:46:26.640 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-10-07T16:46:26.734 INFO  service - Starting java
+2025-10-07T16:46:26.907 INFO  service - Started process java (9900).
+2025-10-07T16:46:27.005 INFO  service - Service started successfully.
+2025-10-07T16:46:36.582 WARN  service - Child process 'java (9900)' finished with code -1.
+2025-10-08T09:19:27.999 DEBUG console - Starting WinSW in service mode.
+2025-10-08T09:19:28.125 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-10-08T09:19:28.213 INFO  service - Starting java
+2025-10-08T09:19:28.395 INFO  service - Started process java (4404).
+2025-10-08T09:19:28.459 INFO  service - Service started successfully.
+2025-10-08T09:19:34.556 WARN  service - Child process 'java (4404)' finished with code -1.
+2025-10-12T12:13:52.778 DEBUG console - Starting WinSW in service mode.
+2025-10-12T12:13:52.867 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-10-12T12:13:52.910 INFO  service - Starting java
+2025-10-12T12:13:53.009 INFO  service - Started process java (11112).
+2025-10-12T12:13:53.076 INFO  service - Service started successfully.
+2025-10-12T12:13:59.025 WARN  service - Child process 'java (11112)' finished with code -1.
+2025-10-13T10:41:37.709 DEBUG console - Starting WinSW in service mode.
+2025-10-13T10:41:37.794 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-10-13T10:41:37.839 INFO  service - Starting java
+2025-10-13T10:41:37.913 INFO  service - Started process java (10808).
+2025-10-13T10:41:38.014 INFO  service - Service started successfully.
+2025-10-13T10:41:43.543 WARN  service - Child process 'java (10808)' finished with code -1.
+2025-10-13T10:45:02.263 DEBUG console - Starting WinSW in service mode.
+2025-10-13T10:45:02.341 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-10-13T10:45:02.385 INFO  service - Starting java
+2025-10-13T10:45:02.465 INFO  service - Started process java (10676).
+2025-10-13T10:45:02.544 INFO  service - Service started successfully.
+2025-10-13T10:45:07.824 WARN  service - Child process 'java (10676)' finished with code -1.
+2025-10-15T11:02:52.669 DEBUG console - Starting WinSW in service mode.
+2025-10-15T11:02:52.739 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-10-15T11:02:52.773 INFO  service - Starting java
+2025-10-15T11:02:52.837 INFO  service - Started process java (10580).
+2025-10-15T11:02:52.904 INFO  service - Service started successfully.
+2025-10-15T11:02:57.720 WARN  service - Child process 'java (10580)' finished with code -1.
+2025-10-16T10:34:02.504 DEBUG console - Starting WinSW in service mode.
+2025-10-16T10:34:02.596 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-10-16T10:34:02.648 INFO  service - Starting java
+2025-10-16T10:34:02.727 INFO  service - Started process java (10328).
+2025-10-16T10:34:02.787 INFO  service - Service started successfully.
+2025-10-16T10:34:08.929 WARN  service - Child process 'java (10328)' finished with code -1.
+2025-10-24T10:22:08.786 DEBUG console - Starting WinSW in service mode.
+2025-10-24T10:22:08.864 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-10-24T10:22:08.912 INFO  service - Starting java
+2025-10-24T10:22:08.982 INFO  service - Started process java (10172).
+2025-10-24T10:22:09.037 INFO  service - Service started successfully.
+2025-10-24T10:22:14.665 WARN  service - Child process 'java (10172)' finished with code -1.
+2025-10-24T10:24:30.566 DEBUG console - Starting WinSW in service mode.
+2025-10-24T10:24:30.643 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-10-24T10:24:30.693 INFO  service - Starting java
+2025-10-24T10:24:30.779 INFO  service - Started process java (9800).
+2025-10-24T10:24:30.872 INFO  service - Service started successfully.
+2025-10-24T10:24:36.427 WARN  service - Child process 'java (9800)' finished with code -1.
+2025-10-27T11:14:12.989 DEBUG console - Starting WinSW in service mode.
+2025-10-27T11:14:13.186 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-10-27T11:14:13.265 INFO  service - Starting java
+2025-10-27T11:14:13.344 INFO  service - Started process java (9864).
+2025-10-27T11:14:13.410 INFO  service - Service started successfully.
+2025-10-27T11:14:20.181 WARN  service - Child process 'java (9864)' finished with code -1.
+2025-10-27T12:04:59.876 DEBUG console - Starting WinSW in service mode.
+2025-10-27T12:04:59.997 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-10-27T12:05:00.059 INFO  service - Starting java
+2025-10-27T12:05:00.161 INFO  service - Started process java (18060).
+2025-10-27T12:05:00.228 INFO  service - Service started successfully.
+2025-10-29T12:32:59.302 WARN  service - Child process 'java (18060)' finished with code 143.
+2025-10-29T12:33:52.233 DEBUG console - Starting WinSW in service mode.
+2025-10-29T12:33:52.358 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-10-29T12:33:52.414 INFO  service - Starting java
+2025-10-29T12:33:52.486 INFO  service - Started process java (9528).
+2025-10-29T12:33:52.582 INFO  service - Service started successfully.
+2025-10-29T12:33:55.790 WARN  service - Child process 'java (9528)' finished with code -1.
+2025-10-29T12:36:06.689 DEBUG console - Starting WinSW in service mode.
+2025-10-29T12:36:06.791 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-10-29T12:36:06.836 INFO  service - Starting java
+2025-10-29T12:36:06.938 INFO  service - Started process java (9784).
+2025-10-29T12:36:07.055 INFO  service - Service started successfully.
+2025-10-29T12:36:13.989 WARN  service - Child process 'java (9784)' finished with code -1.
+2025-10-30T10:54:49.034 DEBUG console - Starting WinSW in service mode.
+2025-10-30T10:54:49.242 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-10-30T10:54:49.337 INFO  service - Starting java
+2025-10-30T10:54:49.489 INFO  service - Started process java (24924).
+2025-10-30T10:54:49.643 INFO  service - Service started successfully.
+2025-11-03T12:05:41.787 WARN  service - Child process 'java (24924)' finished with code 143.
+2025-11-03T12:15:59.760 DEBUG console - Starting WinSW in service mode.
+2025-11-03T12:15:59.894 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-11-03T12:15:59.951 INFO  service - Starting java
+2025-11-03T12:16:00.074 INFO  service - Started process java (10260).
+2025-11-03T12:16:00.222 INFO  service - Service started successfully.
+2025-11-03T12:16:05.392 WARN  service - Child process 'java (10260)' finished with code -1.
+2025-11-03T12:19:10.382 DEBUG console - Starting WinSW in service mode.
+2025-11-03T12:19:10.478 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-11-03T12:19:10.523 INFO  service - Starting java
+2025-11-03T12:19:10.635 INFO  service - Started process java (10160).
+2025-11-03T12:19:10.745 INFO  service - Service started successfully.
+2025-11-03T12:19:15.959 WARN  service - Child process 'java (10160)' finished with code -1.
+2025-11-09T20:59:46.852 DEBUG console - Starting WinSW in service mode.
+2025-11-09T20:59:46.948 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-11-09T20:59:47.005 INFO  service - Starting java
+2025-11-09T20:59:47.129 INFO  service - Started process java (10716).
+2025-11-09T20:59:47.317 INFO  service - Service started successfully.
+2025-11-09T20:59:52.468 WARN  service - Child process 'java (10716)' finished with code -1.
+2025-11-11T13:19:12.748 DEBUG console - Starting WinSW in service mode.
+2025-11-11T13:19:13.398 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-11-11T13:19:13.686 INFO  service - Starting java
+2025-11-11T13:19:13.789 INFO  service - Started process java (10900).
+2025-11-11T13:19:13.943 INFO  service - Service started successfully.
+2025-11-11T13:19:17.897 WARN  service - Child process 'java (10900)' finished with code -1.
+2025-11-17T11:26:01.624 DEBUG console - Starting WinSW in service mode.
+2025-11-17T11:26:01.745 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-11-17T11:26:01.846 INFO  service - Starting java
+2025-11-17T11:26:01.933 INFO  service - Started process java (10940).
+2025-11-17T11:26:02.036 INFO  service - Service started successfully.
+2025-11-17T11:26:08.453 WARN  service - Child process 'java (10940)' finished with code -1.
+2025-11-17T11:28:38.602 DEBUG console - Starting WinSW in service mode.
+2025-11-17T11:28:38.745 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-11-17T11:28:38.809 INFO  service - Starting java
+2025-11-17T11:28:38.930 INFO  service - Started process java (10520).
+2025-11-17T11:28:39.034 INFO  service - Service started successfully.
+2025-11-17T11:28:44.713 WARN  service - Child process 'java (10520)' finished with code -1.
+2025-11-19T11:14:04.326 DEBUG console - Starting WinSW in service mode.
+2025-11-19T11:14:04.397 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-11-19T11:14:04.461 INFO  service - Starting java
+2025-11-19T11:14:04.521 INFO  service - Started process java (10244).
+2025-11-19T11:14:04.582 INFO  service - Service started successfully.
+2025-11-19T11:14:09.488 WARN  service - Child process 'java (10244)' finished with code -1.
+2025-11-19T17:21:44.511 DEBUG console - Starting WinSW in service mode.
+2025-11-19T17:21:44.626 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-11-19T17:21:44.678 INFO  service - Starting java
+2025-11-19T17:21:44.773 INFO  service - Started process java (28624).
+2025-11-19T17:21:44.812 INFO  service - Service started successfully.
+2025-12-03T18:48:27.271 WARN  service - Child process 'java (28624)' finished with code 143.
+2025-12-03T18:52:53.769 DEBUG console - Starting WinSW in service mode.
+2025-12-03T18:52:53.971 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-12-03T18:52:54.125 INFO  service - Starting java
+2025-12-03T18:52:54.405 INFO  service - Started process java (10148).
+2025-12-03T18:52:54.554 INFO  service - Service started successfully.
+2025-12-03T18:53:00.235 WARN  service - Child process 'java (10148)' finished with code -1.
+2025-12-03T18:56:26.893 DEBUG console - Starting WinSW in service mode.
+2025-12-03T18:56:27.322 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-12-03T18:56:27.527 INFO  service - Starting java
+2025-12-03T18:56:27.737 INFO  service - Started process java (8512).
+2025-12-03T18:56:27.811 INFO  service - Service started successfully.
+2025-12-03T18:56:33.778 WARN  service - Child process 'java (8512)' finished with code -1.
+2025-12-04T08:25:47.984 DEBUG console - Starting WinSW in service mode.
+2025-12-04T08:25:48.104 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-12-04T08:25:48.204 INFO  service - Starting java
+2025-12-04T08:25:48.345 INFO  service - Started process java (9804).
+2025-12-04T08:25:48.427 INFO  service - Service started successfully.
+2025-12-04T08:25:52.996 WARN  service - Child process 'java (9804)' finished with code -1.
+2025-12-09T14:18:49.303 DEBUG console - Starting WinSW in service mode.
+2025-12-09T14:18:49.354 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-12-09T14:18:49.376 INFO  service - Starting java
+2025-12-09T14:18:49.412 INFO  service - Started process java (10116).
+2025-12-09T14:18:49.442 INFO  service - Service started successfully.
+2025-12-09T14:18:56.031 WARN  service - Child process 'java (10116)' finished with code -1.
+2025-12-09T14:23:43.496 DEBUG console - Starting WinSW in service mode.
+2025-12-09T14:23:43.654 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-12-09T14:23:43.843 INFO  service - Starting java
+2025-12-09T14:23:44.024 INFO  service - Started process java (10184).
+2025-12-09T14:23:44.119 INFO  service - Service started successfully.
+2025-12-09T14:23:49.583 WARN  service - Child process 'java (10184)' finished with code -1.
+2025-12-09T14:23:49.650 DEBUG service - Found child process 'java (9356)'.
+2025-12-09T14:23:49.653 DEBUG service - Stopping process 'java (9356)'...
+2025-12-09T14:23:49.654 DEBUG service - Process 'java (9356)' has already exited.
+2025-12-12T18:38:57.639 DEBUG console - Starting WinSW in service mode.
+2025-12-12T18:38:57.798 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-12-12T18:38:57.902 INFO  service - Starting java
+2025-12-12T18:38:58.132 INFO  service - Started process java (9376).
+2025-12-12T18:38:58.302 INFO  service - Service started successfully.
+2025-12-12T18:39:03.774 WARN  service - Child process 'java (9376)' finished with code -1.
+2025-12-12T18:42:34.101 DEBUG console - Starting WinSW in service mode.
+2025-12-12T18:42:34.404 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-12-12T18:42:34.578 INFO  service - Starting java
+2025-12-12T18:42:34.747 INFO  service - Started process java (9800).
+2025-12-12T18:42:34.838 INFO  service - Service started successfully.
+2025-12-12T18:42:47.417 WARN  service - Child process 'java (9800)' finished with code -1.
+2025-12-18T02:24:31.258 DEBUG console - Starting WinSW in service mode.
+2025-12-18T02:24:31.331 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-12-18T02:24:31.378 INFO  service - Starting java
+2025-12-18T02:24:31.464 INFO  service - Started process java (9360).
+2025-12-18T02:24:31.538 INFO  service - Service started successfully.
+2025-12-18T02:24:43.461 WARN  service - Child process 'java (9360)' finished with code -1.
+2025-12-18T02:24:43.628 DEBUG service - Found child process 'java (10172)'.
+2025-12-18T02:24:43.645 DEBUG service - Stopping process 'java (10172)'...
+2025-12-18T02:24:43.647 DEBUG service - Process 'java (10172)' has already exited.
+2025-12-18T08:10:56.376 DEBUG console - Starting WinSW in service mode.
+2025-12-18T08:10:56.473 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-12-18T08:10:56.528 INFO  service - Starting java
+2025-12-18T08:10:56.630 INFO  service - Started process java (10092).
+2025-12-18T08:10:56.696 INFO  service - Service started successfully.
+2025-12-18T08:11:08.380 WARN  service - Child process 'java (10092)' finished with code -1.
+2025-12-19T11:05:59.360 DEBUG console - Starting WinSW in service mode.
+2025-12-19T11:05:59.511 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-12-19T11:05:59.580 INFO  service - Starting java
+2025-12-19T11:05:59.693 INFO  service - Started process java (10040).
+2025-12-19T11:05:59.757 INFO  service - Service started successfully.
+2025-12-19T11:06:10.708 WARN  service - Child process 'java (10040)' finished with code -1.
+2025-12-23T08:29:25.374 DEBUG console - Starting WinSW in service mode.
+2025-12-23T08:29:25.499 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-12-23T08:29:25.582 INFO  service - Starting java
+2025-12-23T08:29:25.750 INFO  service - Started process java (9328).
+2025-12-23T08:29:25.852 INFO  service - Service started successfully.
+2025-12-23T08:29:30.200 WARN  service - Child process 'java (9328)' finished with code -1.
+2025-12-27T14:12:59.148 DEBUG console - Starting WinSW in service mode.
+2025-12-27T14:12:59.265 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-12-27T14:12:59.378 INFO  service - Starting java
+2025-12-27T14:12:59.495 INFO  service - Started process java (10316).
+2025-12-27T14:12:59.573 INFO  service - Service started successfully.
+2025-12-27T14:13:04.822 WARN  service - Child process 'java (10316)' finished with code -1.
+2025-12-30T10:52:04.316 DEBUG console - Starting WinSW in service mode.
+2025-12-30T10:52:04.387 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2025-12-30T10:52:04.459 INFO  service - Starting java
+2025-12-30T10:52:04.552 INFO  service - Started process java (10052).
+2025-12-30T10:52:04.619 INFO  service - Service started successfully.
+2025-12-30T10:52:10.178 WARN  service - Child process 'java (10052)' finished with code -1.
+2026-01-03T08:35:19.440 DEBUG console - Starting WinSW in service mode.
+2026-01-03T08:35:19.506 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-01-03T08:35:19.848 INFO  service - Starting java
+2026-01-03T08:35:20.886 INFO  service - Started process java (10220).
+2026-01-03T08:35:20.991 INFO  service - Service started successfully.
+2026-01-03T08:35:27.052 WARN  service - Child process 'java (10220)' finished with code -1.
+2026-01-06T10:14:04.875 DEBUG console - Starting WinSW in service mode.
+2026-01-06T10:14:04.935 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-01-06T10:14:04.958 INFO  service - Starting java
+2026-01-06T10:14:05.004 INFO  service - Started process java (4488).
+2026-01-06T10:14:05.041 INFO  service - Service started successfully.
+2026-01-18T15:55:38.394 INFO  service - Stopping jenkins-agent
+2026-01-18T15:55:38.440 DEBUG service - ProcessKill 4488
+2026-01-18T15:55:38.561 INFO  service - Child process 'java (4488)' canceled with code -1073741510.
+2026-01-18T15:55:38.628 INFO  service - Finished jenkins-agent
+2026-01-18T15:55:38.629 INFO  service - Service was shut down successfully.
+2026-01-19T12:00:51.340 DEBUG console - Starting WinSW in service mode.
+2026-01-19T12:00:51.465 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-01-19T12:00:51.555 INFO  service - Starting java
+2026-01-19T12:00:51.678 INFO  service - Started process java (9440).
+2026-01-19T12:00:51.742 INFO  service - Service started successfully.
+2026-01-19T12:01:00.275 WARN  service - Child process 'java (9440)' finished with code -1.
+2026-01-19T12:04:08.045 DEBUG console - Starting WinSW in service mode.
+2026-01-19T12:04:08.138 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-01-19T12:04:08.284 INFO  service - Starting java
+2026-01-19T12:04:08.458 INFO  service - Started process java (9636).
+2026-01-19T12:04:08.538 INFO  service - Service started successfully.
+2026-01-19T12:04:15.483 WARN  service - Child process 'java (9636)' finished with code -1.
+2026-01-19T21:31:03.821 DEBUG console - Starting WinSW in service mode.
+2026-01-19T21:31:03.906 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-01-19T21:31:04.046 INFO  service - Starting java
+2026-01-19T21:31:04.204 INFO  service - Started process java (10236).
+2026-01-19T21:31:04.261 INFO  service - Service started successfully.
+2026-01-19T21:31:10.953 WARN  service - Child process 'java (10236)' finished with code -1.
+2026-01-20T15:02:09.675 DEBUG console - Starting WinSW in service mode.
+2026-01-20T15:02:09.710 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-01-20T15:02:09.726 INFO  service - Starting java
+2026-01-20T15:02:09.765 INFO  service - Started process java (11408).
+2026-01-20T15:02:09.789 INFO  service - Service started successfully.
+2026-01-21T21:36:41.510 WARN  service - Child process 'java (11408)' finished with code 143.
+2026-01-21T21:40:24.967 DEBUG console - Starting WinSW in service mode.
+2026-01-21T21:40:25.058 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-01-21T21:40:25.128 INFO  service - Starting java
+2026-01-21T21:40:25.285 INFO  service - Started process java (10104).
+2026-01-21T21:40:25.383 INFO  service - Service started successfully.
+2026-01-21T21:40:32.397 WARN  service - Child process 'java (10104)' finished with code -1.
+2026-01-22T07:35:55.519 DEBUG console - Starting WinSW in service mode.
+2026-01-22T07:35:55.559 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-01-22T07:35:55.580 INFO  service - Starting java
+2026-01-22T07:35:55.626 INFO  service - Started process java (2140).
+2026-01-22T07:35:55.654 INFO  service - Service started successfully.
+2026-01-22T09:34:09.685 WARN  service - Child process 'java (2140)' finished with code 143.
+2026-01-22T09:35:33.922 DEBUG console - Starting WinSW in service mode.
+2026-01-22T09:35:34.005 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-01-22T09:35:34.079 INFO  service - Starting java
+2026-01-22T09:35:34.213 INFO  service - Started process java (9304).
+2026-01-22T09:35:34.294 INFO  service - Service started successfully.
+2026-01-22T09:35:41.596 WARN  service - Child process 'java (9304)' finished with code -1.
+2026-01-22T13:59:15.633 DEBUG console - Starting WinSW in service mode.
+2026-01-22T13:59:15.766 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-01-22T13:59:15.819 INFO  service - Starting java
+2026-01-22T13:59:16.027 INFO  service - Started process java (10276).
+2026-01-22T13:59:16.122 INFO  service - Service started successfully.
+2026-01-22T13:59:23.503 WARN  service - Child process 'java (10276)' finished with code -1.
+2026-01-23T13:58:25.273 DEBUG console - Starting WinSW in service mode.
+2026-01-23T13:58:25.514 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-01-23T13:58:25.623 INFO  service - Starting java
+2026-01-23T13:58:25.756 INFO  service - Started process java (10272).
+2026-01-23T13:58:25.828 INFO  service - Service started successfully.
+2026-01-23T13:58:33.511 WARN  service - Child process 'java (10272)' finished with code -1.
+2026-01-27T18:36:02.377 DEBUG console - Starting WinSW in service mode.
+2026-01-27T18:36:03.061 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-01-27T18:36:03.300 INFO  service - Starting java
+2026-01-27T18:36:03.494 INFO  service - Started process java (9568).
+2026-01-27T18:36:03.646 INFO  service - Service started successfully.
+2026-01-27T18:36:10.327 WARN  service - Child process 'java (9568)' finished with code -1.
+2026-01-27T18:39:43.240 DEBUG console - Starting WinSW in service mode.
+2026-01-27T18:39:43.374 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-01-27T18:39:43.490 INFO  service - Starting java
+2026-01-27T18:39:43.799 INFO  service - Started process java (9600).
+2026-01-27T18:39:43.957 INFO  service - Service started successfully.
+2026-01-27T18:39:49.611 WARN  service - Child process 'java (9600)' finished with code -1.
+2026-02-02T12:23:59.170 DEBUG console - Starting WinSW in service mode.
+2026-02-02T12:23:59.343 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-02-02T12:23:59.485 INFO  service - Starting java
+2026-02-02T12:23:59.798 INFO  service - Started process java (9548).
+2026-02-02T12:23:59.909 INFO  service - Service started successfully.
+2026-02-02T12:24:07.698 WARN  service - Child process 'java (9548)' finished with code -1.
+2026-02-02T12:29:05.109 DEBUG console - Starting WinSW in service mode.
+2026-02-02T12:29:05.260 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-02-02T12:29:05.373 INFO  service - Starting java
+2026-02-02T12:29:05.614 INFO  service - Started process java (9476).
+2026-02-02T12:29:05.718 INFO  service - Service started successfully.
+2026-02-02T12:29:16.558 WARN  service - Child process 'java (9476)' finished with code -1.
+2026-02-04T13:37:40.574 DEBUG console - Starting WinSW in service mode.
+2026-02-04T13:37:40.716 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-02-04T13:37:40.901 INFO  service - Starting java
+2026-02-04T13:37:41.113 INFO  service - Started process java (9756).
+2026-02-04T13:37:41.214 INFO  service - Service started successfully.
+2026-02-04T13:37:47.152 WARN  service - Child process 'java (9756)' finished with code -1.
+2026-02-04T16:50:59.526 DEBUG console - Starting WinSW in service mode.
+2026-02-04T16:50:59.638 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-02-04T16:50:59.707 INFO  service - Starting java
+2026-02-04T16:50:59.922 INFO  service - Started process java (7588).
+2026-02-04T16:51:00.005 INFO  service - Service started successfully.
+2026-02-04T16:51:14.017 WARN  service - Child process 'java (7588)' finished with code -1.
+2026-02-04T16:57:23.884 DEBUG console - Starting WinSW in service mode.
+2026-02-04T16:57:23.984 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-02-04T16:57:24.031 INFO  service - Starting java
+2026-02-04T16:57:24.194 INFO  service - Started process java (10120).
+2026-02-04T16:57:24.263 INFO  service - Service started successfully.
+2026-02-04T16:57:29.470 WARN  service - Child process 'java (10120)' finished with code -1.
+2026-02-04T17:04:05.084 DEBUG console - Starting WinSW in service mode.
+2026-02-04T17:04:05.191 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-02-04T17:04:05.283 INFO  service - Starting java
+2026-02-04T17:04:05.420 INFO  service - Started process java (9636).
+2026-02-04T17:04:05.548 INFO  service - Service started successfully.
+2026-02-04T17:04:12.513 WARN  service - Child process 'java (9636)' finished with code -1.
+2026-02-07T15:43:14.820 DEBUG console - Starting WinSW in service mode.
+2026-02-07T15:43:15.890 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-02-07T15:43:16.235 INFO  service - Starting java
+2026-02-07T15:43:16.665 INFO  service - Started process java (11100).
+2026-02-07T15:43:17.191 INFO  service - Service started successfully.
+2026-02-07T15:43:23.595 WARN  service - Child process 'java (11100)' finished with code -1.
+2026-02-10T08:51:46.177 DEBUG console - Starting WinSW in service mode.
+2026-02-10T08:51:46.292 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-02-10T08:51:46.345 INFO  service - Starting java
+2026-02-10T08:51:46.492 INFO  service - Started process java (9912).
+2026-02-10T08:51:46.557 INFO  service - Service started successfully.
+2026-02-10T08:51:53.435 WARN  service - Child process 'java (9912)' finished with code -1.
+2026-02-10T12:51:00.923 DEBUG console - Starting WinSW in service mode.
+2026-02-10T12:51:00.954 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-02-10T12:51:00.968 INFO  service - Starting java
+2026-02-10T12:51:01.002 INFO  service - Started process java (30204).
+2026-02-10T12:51:01.024 INFO  service - Service started successfully.
+2026-02-11T10:40:58.179 WARN  service - Child process 'java (30204)' finished with code 143.
+2026-02-11T10:42:49.827 DEBUG console - Starting WinSW in service mode.
+2026-02-11T10:42:49.912 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-02-11T10:42:49.958 INFO  service - Starting java
+2026-02-11T10:42:50.045 INFO  service - Started process java (4392).
+2026-02-11T10:42:50.144 INFO  service - Service started successfully.
+2026-02-11T10:42:56.742 WARN  service - Child process 'java (4392)' finished with code -1.
+2026-02-12T09:44:17.129 DEBUG console - Starting WinSW in service mode.
+2026-02-12T09:44:17.223 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-02-12T09:44:17.331 INFO  service - Starting java
+2026-02-12T09:44:17.539 INFO  service - Started process java (9468).
+2026-02-12T09:44:17.631 INFO  service - Service started successfully.
+2026-02-12T09:44:23.990 WARN  service - Child process 'java (9468)' finished with code -1.
+2026-02-12T09:48:11.898 DEBUG console - Starting WinSW in service mode.
+2026-02-12T09:48:12.052 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-02-12T09:48:12.232 INFO  service - Starting java
+2026-02-12T09:48:12.389 INFO  service - Started process java (9276).
+2026-02-12T09:48:12.487 INFO  service - Service started successfully.
+2026-02-12T09:48:19.124 WARN  service - Child process 'java (9276)' finished with code -1.
+2026-02-19T14:15:00.717 DEBUG console - Starting WinSW in service mode.
+2026-02-19T14:15:00.788 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-02-19T14:15:00.852 INFO  service - Starting java
+2026-02-19T14:15:00.957 INFO  service - Started process java (10284).
+2026-02-19T14:15:01.047 INFO  service - Service started successfully.
+2026-02-19T14:15:08.456 WARN  service - Child process 'java (10284)' finished with code -1.
+2026-02-23T08:57:24.084 DEBUG console - Starting WinSW in service mode.
+2026-02-23T08:57:24.189 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-02-23T08:57:24.239 INFO  service - Starting java
+2026-02-23T08:57:24.403 INFO  service - Started process java (10212).
+2026-02-23T08:57:24.513 INFO  service - Service started successfully.
+2026-02-23T08:57:31.718 WARN  service - Child process 'java (10212)' finished with code -1.
+2026-02-27T20:44:49.427 DEBUG console - Starting WinSW in service mode.
+2026-02-27T20:44:49.563 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-02-27T20:44:49.667 INFO  service - Starting java
+2026-02-27T20:44:49.801 INFO  service - Started process java (10040).
+2026-02-27T20:44:49.907 INFO  service - Service started successfully.
+2026-02-27T20:44:57.933 WARN  service - Child process 'java (10040)' finished with code -1.
+2026-02-27T20:50:00.756 DEBUG console - Starting WinSW in service mode.
+2026-02-27T20:50:00.842 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-02-27T20:50:00.900 INFO  service - Starting java
+2026-02-27T20:50:01.037 INFO  service - Started process java (10040).
+2026-02-27T20:50:01.192 INFO  service - Service started successfully.
+2026-02-27T20:50:15.058 WARN  service - Child process 'java (10040)' finished with code -1.
+2026-03-01T19:54:59.623 DEBUG console - Starting WinSW in service mode.
+2026-03-01T19:54:59.775 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-03-01T19:54:59.890 INFO  service - Starting java
+2026-03-01T19:55:00.218 INFO  service - Started process java (10636).
+2026-03-01T19:55:00.482 INFO  service - Service started successfully.
+2026-03-01T19:55:14.703 WARN  service - Child process 'java (10636)' finished with code -1.
+2026-03-02T17:03:18.621 DEBUG console - Starting WinSW in service mode.
+2026-03-02T17:03:18.739 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-03-02T17:03:18.789 INFO  service - Starting java
+2026-03-02T17:03:18.936 INFO  service - Started process java (10340).
+2026-03-02T17:03:19.048 INFO  service - Service started successfully.
+2026-03-02T17:03:25.689 WARN  service - Child process 'java (10340)' finished with code -1.
+2026-03-07T13:21:58.253 DEBUG console - Starting WinSW in service mode.
+2026-03-07T13:21:58.346 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-03-07T13:21:58.399 INFO  service - Starting java
+2026-03-07T13:21:58.532 INFO  service - Started process java (10360).
+2026-03-07T13:21:58.596 INFO  service - Service started successfully.
+2026-03-07T13:22:09.264 WARN  service - Child process 'java (10360)' finished with code -1.
+2026-03-07T14:54:24.924 DEBUG console - Starting WinSW in service mode.
+2026-03-07T14:54:25.008 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-03-07T14:54:25.084 INFO  service - Starting java
+2026-03-07T14:54:25.224 INFO  service - Started process java (10300).
+2026-03-07T14:54:25.319 INFO  service - Service started successfully.
+2026-03-07T14:54:34.317 WARN  service - Child process 'java (10300)' finished with code -1.
+2026-03-14T12:35:36.976 DEBUG console - Starting WinSW in service mode.
+2026-03-14T12:35:37.105 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-03-14T12:35:37.225 INFO  service - Starting java
+2026-03-14T12:35:37.354 INFO  service - Started process java (8792).
+2026-03-14T12:35:37.414 INFO  service - Service started successfully.
+2026-03-14T12:35:45.776 WARN  service - Child process 'java (8792)' finished with code -1.
+2026-03-14T12:39:12.276 DEBUG console - Starting WinSW in service mode.
+2026-03-14T12:39:12.397 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-03-14T12:39:12.504 INFO  service - Starting java
+2026-03-14T12:39:12.662 INFO  service - Started process java (9848).
+2026-03-14T12:39:12.791 INFO  service - Service started successfully.
+2026-03-14T12:39:24.513 WARN  service - Child process 'java (9848)' finished with code -1.
+2026-03-14T22:08:26.931 DEBUG console - Starting WinSW in service mode.
+2026-03-14T22:08:27.025 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-03-14T22:08:27.072 INFO  service - Starting java
+2026-03-14T22:08:27.224 INFO  service - Started process java (10180).
+2026-03-14T22:08:27.338 INFO  service - Service started successfully.
+2026-03-14T22:08:39.014 WARN  service - Child process 'java (10180)' finished with code -1.
+2026-03-16T17:15:24.249 DEBUG console - Starting WinSW in service mode.
+2026-03-16T17:15:24.362 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-03-16T17:15:24.403 INFO  service - Starting java
+2026-03-16T17:15:24.500 INFO  service - Started process java (10228).
+2026-03-16T17:15:24.581 INFO  service - Service started successfully.
+2026-03-16T17:15:33.461 WARN  service - Child process 'java (10228)' finished with code -1.
+2026-03-19T18:44:58.608 DEBUG console - Starting WinSW in service mode.
+2026-03-19T18:44:58.696 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-03-19T18:44:58.799 INFO  service - Starting java
+2026-03-19T18:44:59.006 INFO  service - Started process java (10348).
+2026-03-19T18:44:59.255 INFO  service - Service started successfully.
+2026-03-19T18:45:04.146 WARN  service - Child process 'java (10348)' finished with code -1.
+2026-03-23T10:51:26.788 DEBUG console - Starting WinSW in service mode.
+2026-03-23T10:51:26.961 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-03-23T10:51:27.063 INFO  service - Starting java
+2026-03-23T10:51:27.183 INFO  service - Started process java (10172).
+2026-03-23T10:51:27.273 INFO  service - Service started successfully.
+2026-03-23T10:51:43.914 WARN  service - Child process 'java (10172)' finished with code -1.
+2026-03-24T14:26:28.581 DEBUG console - Starting WinSW in service mode.
+2026-03-24T14:26:28.612 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-03-24T14:26:28.627 INFO  service - Starting java
+2026-03-24T14:26:28.659 INFO  service - Started process java (12328).
+2026-03-24T14:26:28.684 INFO  service - Service started successfully.
+2026-03-25T14:38:10.980 DEBUG console - Starting WinSW in service mode.
+2026-03-25T14:38:11.102 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-03-25T14:38:11.212 INFO  service - Starting java
+2026-03-25T14:38:11.416 INFO  service - Started process java (10068).
+2026-03-25T14:38:11.483 INFO  service - Service started successfully.
+2026-03-25T14:38:19.349 WARN  service - Child process 'java (10068)' finished with code -1.
+2026-03-26T17:59:05.315 DEBUG console - Starting WinSW in service mode.
+2026-03-26T17:59:05.441 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-03-26T17:59:05.511 INFO  service - Starting java
+2026-03-26T17:59:06.010 INFO  service - Started process java (32644).
+2026-03-26T17:59:06.207 INFO  service - Service started successfully.
+2026-03-27T21:23:56.755 WARN  service - Child process 'java (32644)' finished with code 143.
+2026-03-28T09:18:21.559 DEBUG console - Starting WinSW in service mode.
+2026-03-28T09:18:21.710 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-03-28T09:18:21.775 INFO  service - Starting java
+2026-03-28T09:18:21.910 INFO  service - Started process java (10180).
+2026-03-28T09:18:21.977 INFO  service - Service started successfully.
+2026-03-28T09:18:30.673 WARN  service - Child process 'java (10180)' finished with code -1.
+2026-03-28T10:48:18.138 DEBUG console - Starting WinSW in service mode.
+2026-03-28T10:48:18.218 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-03-28T10:48:18.273 INFO  service - Starting java
+2026-03-28T10:48:18.443 INFO  service - Started process java (5152).
+2026-03-28T10:48:18.541 INFO  service - Service started successfully.
+2026-03-28T10:48:30.260 WARN  service - Child process 'java (5152)' finished with code -1.
+2026-03-28T10:59:30.258 DEBUG console - Starting WinSW in service mode.
+2026-03-28T10:59:30.354 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-03-28T10:59:30.397 INFO  service - Starting java
+2026-03-28T10:59:30.502 INFO  service - Started process java (9884).
+2026-03-28T10:59:30.568 INFO  service - Service started successfully.
+2026-03-28T10:59:38.740 WARN  service - Child process 'java (9884)' finished with code -1.
+2026-03-29T12:00:06.243 DEBUG console - Starting WinSW in service mode.
+2026-03-29T12:00:06.397 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-03-29T12:00:06.447 INFO  service - Starting java
+2026-03-29T12:00:06.554 INFO  service - Started process java (10444).
+2026-03-29T12:00:06.631 INFO  service - Service started successfully.
+2026-03-29T12:00:15.142 WARN  service - Child process 'java (10444)' finished with code -1.
+2026-03-30T11:36:10.843 DEBUG console - Starting WinSW in service mode.
+2026-03-30T11:36:10.876 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-03-30T11:36:10.913 INFO  service - Starting java
+2026-03-30T11:36:10.952 INFO  service - Started process java (14216).
+2026-03-30T11:36:10.977 INFO  service - Service started successfully.
+2026-04-03T08:14:07.344 WARN  service - Child process 'java (14216)' finished with code 143.
+2026-04-06T08:40:15.791 DEBUG console - Starting WinSW in service mode.
+2026-04-06T08:40:16.013 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-04-06T08:40:16.238 INFO  service - Starting java
+2026-04-06T08:40:16.393 INFO  service - Started process java (9112).
+2026-04-06T08:40:16.447 INFO  service - Service started successfully.
+2026-04-06T08:40:25.045 WARN  service - Child process 'java (9112)' finished with code -1.
+2026-04-06T08:46:13.692 DEBUG console - Starting WinSW in service mode.
+2026-04-06T08:46:13.784 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-04-06T08:46:13.833 INFO  service - Starting java
+2026-04-06T08:46:13.963 INFO  service - Started process java (9380).
+2026-04-06T08:46:14.034 INFO  service - Service started successfully.
+2026-04-06T08:46:23.026 WARN  service - Child process 'java (9380)' finished with code -1.
+2026-04-06T09:50:53.602 DEBUG console - Starting WinSW in service mode.
+2026-04-06T09:50:53.737 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-04-06T09:50:53.861 INFO  service - Starting java
+2026-04-06T09:50:54.035 INFO  service - Started process java (9328).
+2026-04-06T09:50:54.124 INFO  service - Service started successfully.
+2026-04-06T09:51:02.047 WARN  service - Child process 'java (9328)' finished with code -1.
+2026-04-06T10:53:34.402 DEBUG console - Starting WinSW in service mode.
+2026-04-06T10:53:34.500 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-04-06T10:53:34.559 INFO  service - Starting java
+2026-04-06T10:53:34.644 INFO  service - Started process java (9744).
+2026-04-06T10:53:34.706 INFO  service - Service started successfully.
+2026-04-06T10:53:42.583 WARN  service - Child process 'java (9744)' finished with code -1.
+2026-04-15T18:18:30.499 DEBUG console - Starting WinSW in service mode.
+2026-04-15T18:18:30.600 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-04-15T18:18:30.668 INFO  service - Starting java
+2026-04-15T18:18:30.786 INFO  service - Started process java (9300).
+2026-04-15T18:18:30.874 INFO  service - Service started successfully.
+2026-04-15T18:18:34.999 WARN  service - Child process 'java (9300)' finished with code -1.
+2026-04-15T18:23:25.861 DEBUG console - Starting WinSW in service mode.
+2026-04-15T18:23:25.999 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-04-15T18:23:26.105 INFO  service - Starting java
+2026-04-15T18:23:26.310 INFO  service - Started process java (8168).
+2026-04-15T18:23:26.388 INFO  service - Service started successfully.
+2026-04-15T18:23:34.358 WARN  service - Child process 'java (8168)' finished with code -1.
+2026-04-17T14:52:53.568 DEBUG console - Starting WinSW in service mode.
+2026-04-17T14:52:53.673 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-04-17T14:52:53.870 INFO  service - Starting java
+2026-04-17T14:52:54.173 INFO  service - Started process java (8388).
+2026-04-17T14:52:54.251 INFO  service - Service started successfully.
+2026-04-17T14:53:01.818 WARN  service - Child process 'java (8388)' finished with code -1.
+2026-04-19T18:59:09.548 DEBUG console - Starting WinSW in service mode.
+2026-04-19T18:59:09.668 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-04-19T18:59:09.848 INFO  service - Starting java
+2026-04-19T18:59:09.984 INFO  service - Started process java (10112).
+2026-04-19T18:59:10.068 INFO  service - Service started successfully.
+2026-04-19T18:59:18.403 WARN  service - Child process 'java (10112)' finished with code -1.
+2026-04-19T19:06:07.904 DEBUG console - Starting WinSW in service mode.
+2026-04-19T19:06:08.026 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-04-19T19:06:08.096 INFO  service - Starting java
+2026-04-19T19:06:08.289 INFO  service - Started process java (10048).
+2026-04-19T19:06:08.359 INFO  service - Service started successfully.
+2026-04-19T19:06:16.375 WARN  service - Child process 'java (10048)' finished with code -1.
+2026-04-19T19:15:30.699 DEBUG console - Starting WinSW in service mode.
+2026-04-19T19:15:30.885 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-04-19T19:15:30.930 INFO  service - Starting java
+2026-04-19T19:15:31.137 INFO  service - Started process java (10056).
+2026-04-19T19:15:31.280 INFO  service - Service started successfully.
+2026-04-19T19:15:38.567 WARN  service - Child process 'java (10056)' finished with code -1.
+2026-04-22T10:12:16.515 DEBUG console - Starting WinSW in service mode.
+2026-04-22T10:12:16.601 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-04-22T10:12:16.704 INFO  service - Starting java
+2026-04-22T10:12:16.881 INFO  service - Started process java (10140).
+2026-04-22T10:12:16.932 INFO  service - Service started successfully.
+2026-04-22T10:12:24.653 WARN  service - Child process 'java (10140)' finished with code -1.
+2026-04-28T19:59:31.827 DEBUG console - Starting WinSW in service mode.
+2026-04-28T19:59:31.859 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-04-28T19:59:31.895 INFO  service - Starting java
+2026-04-28T19:59:31.928 INFO  service - Started process java (43404).
+2026-04-28T19:59:31.951 INFO  service - Service started successfully.
+2026-05-04T09:06:48.546 DEBUG console - Starting WinSW in service mode.
+2026-05-04T09:06:48.679 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-05-04T09:06:48.790 INFO  service - Starting java
+2026-05-04T09:06:48.913 INFO  service - Started process java (9220).
+2026-05-04T09:06:49.025 INFO  service - Service started successfully.
+2026-05-04T09:06:55.594 WARN  service - Child process 'java (9220)' finished with code -1.
+2026-05-04T09:12:51.162 DEBUG console - Starting WinSW in service mode.
+2026-05-04T09:12:51.280 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-05-04T09:12:51.345 INFO  service - Starting java
+2026-05-04T09:12:51.518 INFO  service - Started process java (9532).
+2026-05-04T09:12:51.584 INFO  service - Service started successfully.
+2026-05-04T09:12:57.807 WARN  service - Child process 'java (9532)' finished with code -1.
+2026-05-05T09:05:09.153 DEBUG console - Starting WinSW in service mode.
+2026-05-05T09:05:09.262 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-05-05T09:05:09.317 INFO  service - Starting java
+2026-05-05T09:05:09.515 INFO  service - Started process java (9600).
+2026-05-05T09:05:09.631 INFO  service - Service started successfully.
+2026-05-05T09:05:17.100 WARN  service - Child process 'java (9600)' finished with code -1.
+2026-05-09T13:13:53.606 DEBUG console - Starting WinSW in service mode.
+2026-05-09T13:13:54.127 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-05-09T13:13:54.818 INFO  service - Starting java
+2026-05-09T13:13:54.908 INFO  service - Started process java (10364).
+2026-05-09T13:13:54.960 INFO  service - Service started successfully.
+2026-05-09T13:14:00.627 WARN  service - Child process 'java (10364)' finished with code -1.
+2026-05-12T13:23:09.710 DEBUG console - Starting WinSW in service mode.
+2026-05-12T13:23:09.787 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-05-12T13:23:09.858 INFO  service - Starting java
+2026-05-12T13:23:10.001 INFO  service - Started process java (9808).
+2026-05-12T13:23:10.107 INFO  service - Service started successfully.
+2026-05-12T13:23:20.059 WARN  service - Child process 'java (9808)' finished with code -1.
+2026-05-16T09:19:31.445 DEBUG console - Starting WinSW in service mode.
+2026-05-16T09:19:31.538 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-05-16T09:19:31.585 INFO  service - Starting java
+2026-05-16T09:19:31.814 INFO  service - Started process java (8944).
+2026-05-16T09:19:31.875 INFO  service - Service started successfully.
+2026-05-16T09:19:37.003 WARN  service - Child process 'java (8944)' finished with code -1.
+2026-05-16T09:23:34.412 DEBUG console - Starting WinSW in service mode.
+2026-05-16T09:23:34.559 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-05-16T09:23:34.610 INFO  service - Starting java
+2026-05-16T09:23:34.756 INFO  service - Started process java (9568).
+2026-05-16T09:23:34.826 INFO  service - Service started successfully.
+2026-05-16T09:23:40.242 WARN  service - Child process 'java (9568)' finished with code -1.
+2026-05-18T15:29:13.504 DEBUG console - Starting WinSW in service mode.
+2026-05-18T15:29:13.593 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-05-18T15:29:13.639 INFO  service - Starting java
+2026-05-18T15:29:13.763 INFO  service - Started process java (9704).
+2026-05-18T15:29:13.859 INFO  service - Service started successfully.
+2026-05-18T15:29:19.421 WARN  service - Child process 'java (9704)' finished with code -1.
+2026-05-23T08:20:25.392 DEBUG console - Starting WinSW in service mode.
+2026-05-23T08:20:25.499 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-05-23T08:20:25.579 INFO  service - Starting java
+2026-05-23T08:20:25.649 INFO  service - Started process java (10340).
+2026-05-23T08:20:25.716 INFO  service - Service started successfully.
+2026-05-23T08:20:30.435 WARN  service - Child process 'java (10340)' finished with code -1.
+2026-05-23T09:23:27.257 DEBUG console - Starting WinSW in service mode.
+2026-05-23T09:23:27.386 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-05-23T09:23:27.457 INFO  service - Starting java
+2026-05-23T09:23:27.544 INFO  service - Started process java (9248).
+2026-05-23T09:23:27.595 INFO  service - Service started successfully.
+2026-05-23T09:23:32.094 WARN  service - Child process 'java (9248)' finished with code -1.
+2026-05-24T09:29:42.793 DEBUG console - Starting WinSW in service mode.
+2026-05-24T09:29:42.888 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-05-24T09:29:42.941 INFO  service - Starting java
+2026-05-24T09:29:43.061 INFO  service - Started process java (9764).
+2026-05-24T09:29:43.146 INFO  service - Service started successfully.
+2026-05-24T09:29:49.273 WARN  service - Child process 'java (9764)' finished with code -1.
+2026-05-27T16:03:14.351 DEBUG console - Starting WinSW in service mode.
+2026-05-27T16:03:14.464 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-05-27T16:03:14.508 INFO  service - Starting java
+2026-05-27T16:03:14.579 INFO  service - Started process java (9260).
+2026-05-27T16:03:14.642 INFO  service - Service started successfully.
+2026-05-27T16:03:19.227 WARN  service - Child process 'java (9260)' finished with code -1.
+2026-05-27T19:21:56.273 DEBUG console - Starting WinSW in service mode.
+2026-05-27T19:21:56.354 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-05-27T19:21:56.410 INFO  service - Starting java
+2026-05-27T19:21:56.525 INFO  service - Started process java (8908).
+2026-05-27T19:21:56.589 INFO  service - Service started successfully.
+2026-05-27T19:22:02.614 WARN  service - Child process 'java (8908)' finished with code -1.
+2026-05-29T11:26:14.089 DEBUG console - Starting WinSW in service mode.
+2026-05-29T11:26:14.213 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-05-29T11:26:14.295 INFO  service - Starting java
+2026-05-29T11:26:14.405 INFO  service - Started process java (9564).
+2026-05-29T11:26:14.484 INFO  service - Service started successfully.
+2026-05-29T11:26:20.480 WARN  service - Child process 'java (9564)' finished with code -1.
+2026-06-02T15:56:28.972 DEBUG console - Starting WinSW in service mode.
+2026-06-02T15:56:29.095 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-06-02T15:56:29.144 INFO  service - Starting java
+2026-06-02T15:56:29.269 INFO  service - Started process java (4108).
+2026-06-02T15:56:29.357 INFO  service - Service started successfully.
+2026-06-02T15:56:34.190 WARN  service - Child process 'java (4108)' finished with code -1.
+2026-06-02T16:05:19.619 DEBUG console - Starting WinSW in service mode.
+2026-06-02T16:05:19.752 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-06-02T16:05:19.837 INFO  service - Starting java
+2026-06-02T16:05:19.966 INFO  service - Started process java (9284).
+2026-06-02T16:05:20.039 INFO  service - Service started successfully.
+2026-06-02T16:05:29.938 WARN  service - Child process 'java (9284)' finished with code -1.
+2026-06-02T16:11:28.923 DEBUG console - Starting WinSW in service mode.
+2026-06-02T16:11:28.964 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-06-02T16:11:29.101 INFO  service - Starting java
+2026-06-02T16:11:29.537 INFO  service - Started process java (8584).
+2026-06-02T16:11:29.638 INFO  service - Service started successfully.
+2026-06-02T16:11:40.991 WARN  service - Child process 'java (8584)' finished with code -1.
+2026-06-06T17:20:26.240 DEBUG console - Starting WinSW in service mode.
+2026-06-06T17:20:26.348 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-06-06T17:20:26.435 INFO  service - Starting java
+2026-06-06T17:20:26.597 INFO  service - Started process java (9556).
+2026-06-06T17:20:26.701 INFO  service - Service started successfully.
+2026-06-06T17:20:41.906 WARN  service - Child process 'java (9556)' finished with code -1.
+2026-06-06T18:17:44.524 DEBUG console - Starting WinSW in service mode.
+2026-06-06T18:17:44.632 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-06-06T18:17:44.709 INFO  service - Starting java
+2026-06-06T18:17:44.915 INFO  service - Started process java (9964).
+2026-06-06T18:17:44.964 INFO  service - Service started successfully.
+2026-06-06T18:17:51.218 WARN  service - Child process 'java (9964)' finished with code -1.
+2026-06-07T10:25:32.510 DEBUG console - Starting WinSW in service mode.
+2026-06-07T10:25:32.738 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-06-07T10:25:32.887 INFO  service - Starting java
+2026-06-07T10:25:33.196 INFO  service - Started process java (9308).
+2026-06-07T10:25:33.328 INFO  service - Service started successfully.
+2026-06-07T10:25:40.327 WARN  service - Child process 'java (9308)' finished with code -1.
+2026-06-11T12:06:58.616 DEBUG console - Starting WinSW in service mode.
+2026-06-11T12:06:58.695 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-06-11T12:06:58.747 INFO  service - Starting java
+2026-06-11T12:06:58.837 INFO  service - Started process java (9536).
+2026-06-11T12:06:58.903 INFO  service - Service started successfully.
+2026-06-11T12:07:05.220 WARN  service - Child process 'java (9536)' finished with code -1.
+2026-06-13T16:08:05.401 DEBUG console - Starting WinSW in service mode.
+2026-06-13T16:08:05.536 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-06-13T16:08:05.662 INFO  service - Starting java
+2026-06-13T16:08:05.791 INFO  service - Started process java (9644).
+2026-06-13T16:08:05.902 INFO  service - Service started successfully.
+2026-06-13T16:08:12.625 WARN  service - Child process 'java (9644)' finished with code -1.
+2026-06-14T02:58:31.817 DEBUG console - Starting WinSW in service mode.
+2026-06-14T02:58:32.057 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-06-14T02:58:32.101 INFO  service - Starting java
+2026-06-14T02:58:32.380 INFO  service - Started process java (9116).
+2026-06-14T02:58:32.555 INFO  service - Service started successfully.
+2026-06-14T02:58:50.036 WARN  service - Child process 'java (9116)' finished with code -1.
+2026-06-14T03:04:12.936 DEBUG console - Starting WinSW in service mode.
+2026-06-14T03:04:13.042 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-06-14T03:04:13.070 INFO  service - Starting java
+2026-06-14T03:04:13.228 INFO  service - Started process java (8780).
+2026-06-14T03:04:13.298 INFO  service - Service started successfully.
+2026-06-14T03:04:29.540 WARN  service - Child process 'java (8780)' finished with code -1.
+2026-06-17T09:02:30.473 DEBUG console - Starting WinSW in service mode.
+2026-06-17T09:02:30.568 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-06-17T09:02:30.666 INFO  service - Starting java
+2026-06-17T09:02:31.063 INFO  service - Started process java (10084).
+2026-06-17T09:02:31.159 INFO  service - Service started successfully.
+2026-06-17T09:02:37.437 WARN  service - Child process 'java (10084)' finished with code -1.
+2026-06-17T10:24:45.087 DEBUG console - Starting WinSW in service mode.
+2026-06-17T10:24:45.270 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-06-17T10:24:45.377 INFO  service - Starting java
+2026-06-17T10:24:45.523 INFO  service - Started process java (9236).
+2026-06-17T10:24:45.680 INFO  service - Service started successfully.
+2026-06-17T10:24:52.264 WARN  service - Child process 'java (9236)' finished with code -1.
+2026-06-17T17:28:07.363 DEBUG console - Starting WinSW in service mode.
+2026-06-17T17:28:07.411 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-06-17T17:28:07.434 INFO  service - Starting java
+2026-06-17T17:28:07.485 INFO  service - Started process java (27880).
+2026-06-17T17:28:07.521 INFO  service - Service started successfully.
+2026-06-18T17:03:25.906 WARN  service - Child process 'java (27880)' finished with code 143.
+2026-06-18T17:05:28.428 DEBUG console - Starting WinSW in service mode.
+2026-06-18T17:05:28.477 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-06-18T17:05:28.709 INFO  service - Starting java
+2026-06-18T17:05:28.960 INFO  service - Started process java (9352).
+2026-06-18T17:05:29.064 INFO  service - Service started successfully.
+2026-06-18T17:05:37.910 WARN  service - Child process 'java (9352)' finished with code -1.
+2026-06-18T17:13:12.816 DEBUG console - Starting WinSW in service mode.
+2026-06-18T17:13:12.977 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-06-18T17:13:13.553 INFO  service - Starting java
+2026-06-18T17:13:15.316 INFO  service - Started process java (9920).
+2026-06-18T17:13:16.246 INFO  service - Service started successfully.
+2026-06-18T17:13:27.990 WARN  service - Child process 'java (9920)' finished with code -1.
+2026-06-19T10:22:07.611 DEBUG console - Starting WinSW in service mode.
+2026-06-19T10:22:07.854 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-06-19T10:22:07.990 INFO  service - Starting java
+2026-06-19T10:22:08.187 INFO  service - Started process java (9592).
+2026-06-19T10:22:08.341 INFO  service - Service started successfully.
+2026-06-19T10:22:14.588 WARN  service - Child process 'java (9592)' finished with code -1.
+2026-06-19T12:08:02.089 DEBUG console - Starting WinSW in service mode.
+2026-06-19T12:08:02.152 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-06-19T12:08:02.181 INFO  service - Starting java
+2026-06-19T12:08:02.245 INFO  service - Started process java (25584).
+2026-06-19T12:08:02.305 INFO  service - Service started successfully.
+2026-06-26T14:27:20.881 INFO  service - Stopping jenkins-agent
+2026-06-26T14:27:20.887 WARN  service - Child process 'java (25584)' finished with code 143.
+2026-06-26T14:27:20.901 DEBUG service - ProcessKill 25584
+2026-06-26T14:27:20.945 INFO  service - Child process 'java (25584)' finished with code '143'.
+2026-06-29T11:01:04.254 DEBUG console - Starting WinSW in service mode.
+2026-06-29T11:01:04.475 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-06-29T11:01:04.653 INFO  service - Starting java
+2026-06-29T11:01:04.772 INFO  service - Started process java (10776).
+2026-06-29T11:01:04.879 INFO  service - Service started successfully.
+2026-06-29T11:01:13.917 WARN  service - Child process 'java (10776)' finished with code -1.
+2026-06-29T11:05:23.595 DEBUG console - Starting WinSW in service mode.
+2026-06-29T11:05:23.746 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-06-29T11:05:23.815 INFO  service - Starting java
+2026-06-29T11:05:24.024 INFO  service - Started process java (9220).
+2026-06-29T11:05:24.228 INFO  service - Service started successfully.
+2026-06-29T11:05:31.309 WARN  service - Child process 'java (9220)' finished with code -1.
+2026-06-30T16:16:40.914 DEBUG console - Starting WinSW in service mode.
+2026-06-30T16:16:41.024 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-06-30T16:16:41.082 INFO  service - Starting java
+2026-06-30T16:16:41.199 INFO  service - Started process java (9420).
+2026-06-30T16:16:41.280 INFO  service - Service started successfully.
+2026-06-30T16:16:47.382 WARN  service - Child process 'java (9420)' finished with code -1.
+2026-07-09T15:05:14.760 DEBUG console - Starting WinSW in service mode.
+2026-07-09T15:05:14.944 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-07-09T15:05:15.029 INFO  service - Starting java
+2026-07-09T15:05:15.151 INFO  service - Started process java (9920).
+2026-07-09T15:05:15.219 INFO  service - Service started successfully.
+2026-07-09T15:05:31.469 WARN  service - Child process 'java (9920)' finished with code -1.
+2026-07-11T15:21:57.959 DEBUG console - Starting WinSW in service mode.
+2026-07-11T15:21:58.128 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-07-11T15:21:58.382 INFO  service - Starting java
+2026-07-11T15:21:58.687 INFO  service - Started process java (9600).
+2026-07-11T15:21:58.873 INFO  service - Service started successfully.
+2026-07-11T15:22:15.287 WARN  service - Child process 'java (9600)' finished with code -1.
+2026-07-17T10:52:54.113 DEBUG console - Starting WinSW in service mode.
+2026-07-17T10:52:54.408 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-07-17T10:52:54.690 INFO  service - Starting java
+2026-07-17T10:52:55.026 INFO  service - Started process java (10380).
+2026-07-17T10:52:55.265 INFO  service - Service started successfully.
+2026-07-17T10:53:03.179 WARN  service - Child process 'java (10380)' finished with code -1.
+2026-07-17T10:57:33.318 DEBUG console - Starting WinSW in service mode.
+2026-07-17T10:57:33.433 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-07-17T10:57:33.515 INFO  service - Starting java
+2026-07-17T10:57:33.875 INFO  service - Started process java (8196).
+2026-07-17T10:57:34.115 INFO  service - Service started successfully.
+2026-07-17T10:57:47.012 WARN  service - Child process 'java (8196)' finished with code -1.
+2026-07-17T15:10:36.102 DEBUG console - Starting WinSW in service mode.
+2026-07-17T15:10:36.289 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-07-17T15:10:36.377 INFO  service - Starting java
+2026-07-17T15:10:36.467 INFO  service - Started process java (9360).
+2026-07-17T15:10:36.554 INFO  service - Service started successfully.
+2026-07-17T15:10:57.806 WARN  service - Child process 'java (9360)' finished with code -1.
+2026-07-17T17:14:10.391 DEBUG console - Starting WinSW in service mode.
+2026-07-17T17:14:10.508 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-07-17T17:14:10.647 INFO  service - Starting java
+2026-07-17T17:14:11.200 INFO  service - Started process java (9844).
+2026-07-17T17:14:11.369 INFO  service - Service started successfully.
+2026-07-17T17:14:23.867 WARN  service - Child process 'java (9844)' finished with code -1.
+2026-07-20T09:34:08.555 DEBUG console - Starting WinSW in service mode.
+2026-07-20T09:34:08.692 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-07-20T09:34:09.182 INFO  service - Starting java
+2026-07-20T09:34:09.411 INFO  service - Started process java (10908).
+2026-07-20T09:34:09.532 INFO  service - Service started successfully.
+2026-07-20T09:34:16.983 WARN  service - Child process 'java (10908)' finished with code -1.
+2026-07-20T09:37:16.283 DEBUG console - Starting WinSW in service mode.
+2026-07-20T09:37:16.467 INFO  console - Service 'Jenkins Agent (jenkins-agent)' was refreshed successfully.
+2026-07-20T09:37:16.552 INFO  service - Starting java
+2026-07-20T09:37:16.777 INFO  service - Started process java (9308).
+2026-07-20T09:37:16.871 INFO  service - Service started successfully.
+2026-07-20T09:37:27.797 WARN  service - Child process 'java (9308)' finished with code -1.
